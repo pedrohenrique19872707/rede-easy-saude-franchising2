@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rede Easy Saúde — Franchising | Clínicas populares multiprofissionais</title>
+  <meta name="description" content="Franquias de clínicas populares multiprofissionais com telemedicina, BPO financeiro, marketing centralizado e protocolos clínicos. Suporte 360° da implantação à operação.">
+  <style>
+    :root{
+      --blue:#0b5ed7;
+      --blue-700:#0a53be;
+      --gold:#ffc107;
+      --ink:#111827;
+      --muted:#4b5563;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --ok:#16a34a;
+      --warn:#d97706;
+      --shadow: 0 8px 24px rgba(2,6,23,0.08);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color:var(--ink); background:var(--bg);}
+    a{color:var(--blue); text-decoration:none}
+    header{position:sticky; top:0; z-index:50; background:#fff; box-shadow:0 1px 0 rgba(15,23,42,0.06)}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between; padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:36px; height:36px; border-radius:8px; background:linear-gradient(135deg,var(--blue),#1e80ff); display:grid; place-items:center; color:#fff; font-weight:700}
+    .nav ul{list-style:none; display:flex; gap:18px; margin:0; padding:0; align-items:center}
+    .nav a.btn{padding:10px 14px; border-radius:10px; background:var(--blue); color:#fff; font-weight:600}
+    .hero{padding:56px 0 24px; background:linear-gradient(180deg,#fff, var(--bg));}
+    .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:center}
+    .eyebrow{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border-radius:999px; background:#eef2ff; color:var(--blue-700); font-weight:600; font-size:12px}
+    h1{font-size:38px; line-height:1.1; margin:12px 0 10px}
+    .lead{font-size:18px; color:var(--muted)}
+    .cta-row{display:flex; gap:12px; margin-top:18px; flex-wrap:wrap}
+    .btn{display:inline-flex; gap:10px; align-items:center; padding:12px 16px; border-radius:12px; font-weight:700; border:2px solid transparent; cursor:pointer}
+    .btn-primary{background:var(--blue); color:#fff}
+    .btn-primary:hover{background:var(--blue-700)}
+    .btn-ghost{background:#fff; border-color:#e5e7eb; color:var(--ink)}
+    .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:24px}
+    .stat{background:var(--card); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow); text-align:center}
+    .stat b{font-size:22px; display:block}
+    section{padding:48px 0}
+    .card-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card h3{margin:8px 0 8px}
+    .badge{display:inline-block; background:#ecfeff; color:#155e75; padding:6px 10px; font-weight:700; font-size:12px; border-radius:999px}
+    .list{margin:0; padding-left:18px}
+    .table{width:100%; border-collapse:separate; border-spacing:0 10px; margin-top:8px}
+    .table th, .table td{padding:12px 14px; background:var(--card)}
+    .table th{color:#475569; font-weight:700}
+    .table tr{box-shadow:var(--shadow); border-radius:var(--radius)}
+    .two{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+    details{background:var(--card); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow)}
+    summary{cursor:pointer; font-weight:700}
+    .contact{background:linear-gradient(180deg,#fff, var(--bg));}
+    form{display:grid; gap:12px}
+    input, select, textarea{padding:12px 14px; border:1px solid #e5e7eb; border-radius:10px; font-size:16px; width:100%; background:#fff}
+    label{font-size:13px; color:#475569; font-weight:600}
+    .footer{padding:28px 0 80px; color:#64748b}
+    .row{display:flex; gap:16px; flex-wrap:wrap}
+    .calc{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .disclaimer{font-size:12px; color:#6b7280}
+    .whatsapp{display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:10px; background:#25d366; color:#053d1b; font-weight:800}
+    @media (max-width: 900px){
+      .hero-grid, .card-grid, .two{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">E</div>
+      <div>
+        <strong>Rede Easy Saúde</strong><div style="font-size:12px;color:#64748b;">Franchising</div>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#modelos">Modelos</a></li>
+        <li><a href="#suporte">Suporte</a></li>
+        <li><a href="#invest">Investimento</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn btn-primary" href="#contato">Quero franquear</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Clínicas acessíveis • Modelo validado</span>
+        <h1>Franquias de Clínicas Easy Saúde</h1>
+        <p class="lead">Suporte 360°: implantação, BPO, marketing e telemedicina integrados. Clínicas populares multiprofissionais com prontuário, CRM e protocolos clínicos padronizados.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contato">Quero ser franqueado</a>
+          <a class="btn btn-ghost" href="#invest">Ver investimentos</a>
+          <a class="whatsapp" href="https://wa.me/5584987850394?text=Quero%20franquear%20a%20Rede%20Easy%20Sa%C3%BAde" target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>20+</b><span>Unidades em operação</span></div>
+          <div class="stat"><b>30.000+</b><span>Atendimentos/ano</span></div>
+          <div class="stat"><b>1.000+/mês</b><span>Teleconsultas</span></div>
+          <div class="stat"><b>95%</b><span>Satisfação dos pacientes</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <span class="badge">Pocket Tool</span>
+          <h3>Calculadora rápida de payback</h3>
+          <p>Estime o prazo de retorno com base no CAPEX, receita e margem.</p>
+          <div class="two">
+            <div>
+              <label>CAPEX (R$)</label>
+              <input id="capex" type="number" placeholder="180000">
+            </div>
+            <div>
+              <label>Receita mensal (R$)</label>
+              <input id="revenue" type="number" placeholder="120000">
+            </div>
+          </div>
+          <div class="two" style="margin-top:10px">
+            <div>
+              <label>Margem EBITDA (%)</label>
+              <input id="margin" type="number" placeholder="18">
+            </div>
+            <div>
+              <label>Resultado</label>
+              <input id="resultado" type="text" placeholder="0 meses" readonly>
+            </div>
+          </div>
+          <div class="cta-row" style="margin-top:10px">
+            <button class="btn btn-primary" onclick="calcPayback()">Calcular</button>
+            <button class="btn btn-ghost" onclick="resetCalc()">Limpar</button>
+          </div>
+          <p class="disclaimer">Estimativa simplificada. Não substitui análise financeira completa (DRE, fluxo de caixa e capital de giro).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modelos">
+    <div class="container">
+      <h2>Modelos de Clínica</h2>
+      <p class="lead">Escolha o formato que se adapta à sua cidade e ao seu perfil de investimento.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Easy Express</h3>
+          <p>Formato compacto para alto fluxo em áreas centrais ou galerias.</p>
+          <ul class="list">
+            <li>2–3 consultórios • baixo CAPEX</li>
+            <li>Foco em consultas e telemedicina</li>
+            <li>Cidades 15–80 mil hab.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Easy Standard</h3>
+          <p>Clínica multiprofissional com 3–5 consultórios, exames básicos e telemedicina.</p>
+          <ul class="list">
+            <li>Agenda médica + psicologia/fono/TO</li>
+            <li>Prontuário eletrônico + CRM Easy</li>
+            <li>Cidades 30–150 mil hab.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Easy Premium</h3>
+          <p>Estrutura ampliada com diagnósticos, pequenos procedimentos e centro de terapias.</p>
+          <ul class="list">
+            <li>6–10 consultórios • sala de procedimentos</li>
+            <li>Terapias (ABA/TO/Fono) e exames</li>
+            <li>Cidades 100 mil+ hab.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="suporte" style="background:linear-gradient(180deg,var(--bg),#fff)">
+    <div class="container">
+      <h2>O que o franqueado recebe</h2>
+      <p class="lead">Suporte 360° da implantação à operação contínua.</p>
+      <div class="two">
+        <div class="card">
+          <h3>Implantação</h3>
+          <ul class="list">
+            <li>Projeto arquitetônico padrão Easy</li>
+            <li>Lista de equipamentos e fornecedores</li>
+            <li>POPs e protocolos clínicos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Operação</h3>
+          <ul class="list">
+            <li>BPO financeiro e faturamento</li>
+            <li>QuarkClinic/CRM integrado</li>
+            <li>Treinamento de equipe e metas</li>
+          </ul>
+        </div>
+      </div>
+      <div class="two" style="margin-top:18px">
+        <div class="card">
+          <h3>Marketing & Growth</h3>
+          <ul class="list">
+            <li>Campanhas e calendário Easy</li>
+            <li>Gestão de mídias e inbound</li>
+            <li>Captação B2B (empresas/convênios)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Compliance & Telemedicina</h3>
+          <ul class="list">
+            <li>LGPD e boas práticas de privacidade</li>
+            <li>Telemedicina com compliance CFM</li>
+            <li>POPs clínicos e auditoria de qualidade</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="invest">
+    <div class="container">
+      <h2>Investimento & Royalties</h2>
+      <p class="lead">Valores orientativos. O plano final é personalizado após análise do ponto.</p>
+      <div class="card">
+        <div style="overflow:auto">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Modelo</th>
+                <th>CAPEX Estimado</th>
+                <th>Taxa de Franquia</th>
+                <th>Royalties</th>
+                <th>Marketing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Easy Express</td>
+                <td>R$ 120–180 mil</td>
+                <td>R$ 25 mil</td>
+                <td>5% do faturamento</td>
+                <td>2% do faturamento</td>
+              </tr>
+              <tr>
+                <td>Easy Standard</td>
+                <td>R$ 180–250 mil</td>
+                <td>R$ 35 mil</td>
+                <td>5% do faturamento</td>
+                <td>2% do faturamento</td>
+              </tr>
+              <tr>
+                <td>Easy Premium</td>
+                <td>R$ 250–400 mil</td>
+                <td>R$ 45 mil</td>
+                <td>5% do faturamento</td>
+                <td>2% do faturamento</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="disclaimer">Break-even típico: 6–9 meses (Express) • 9–14 meses (Standard) • 12–18 meses (Premium). Estimativas sujeitas a variações de praça, mix e gestão.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="container">
+      <h2>Perguntas frequentes</h2>
+      <div class="two">
+        <details open>
+          <summary>Qual a cidade mínima?</summary>
+          <p>A partir de 15 mil habitantes (Express). Recomendado 30k+ para Standard.</p>
+        </details>
+        <details>
+          <summary>Posso incluir terapias?</summary>
+          <p>Sim. Estrutura para fono, TO, psicologia e protocolos TEA/TDAH.</p>
+        </details>
+        <details>
+          <summary>É obrigatório médico sócio?</summary>
+          <p>Não, mas recomendamos um responsável técnico local.</p>
+        </details>
+        <details>
+          <summary>Telemedicina está incluída?</summary>
+          <p>Sim, via plataforma integrada ao prontuário com compliance LGPD e CFM.</p>
+        </details>
+        <details>
+          <summary>O que está contemplado na COF?</summary>
+          <p>A Circular de Oferta de Franquia (Lei nº 13.966/2019) inclui: histórico da franqueadora, balanços, suporte ofertado, estimativa de investimento, pendências judiciais, obrigações das partes e prazos. Deve ser entregue ao candidato com pelo menos 10 dias de antecedência à assinatura de qualquer contrato.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="container">
+      <h2>Quero ser Franqueado Easy Saúde</h2>
+      <p class="lead">Preencha e retornaremos em até 24 horas úteis.</p>
+      <div class="two">
+        <div class="card">
+          <form onsubmit="return sendLead(event)">
+            <div class="two">
+              <div>
+                <label>Nome</label>
+                <input id="nome" required placeholder="Seu nome completo">
+              </div>
+              <div>
+                <label>Cidade/UF</label>
+                <input id="cidade" required placeholder="Sua cidade/UF">
+              </div>
+            </div>
+            <div class="two">
+              <div>
+                <label>WhatsApp</label>
+                <input id="whats" type="tel" required placeholder="(00) 90000-0000">
+              </div>
+              <div>
+                <label>E‑mail</label>
+                <input id="email" type="email" required placeholder="voce@exemplo.com">
+              </div>
+            </div>
+            <div>
+              <label>Modelo de interesse</label>
+              <select id="modelo" required>
+                <option value="" disabled selected>Selecione</option>
+                <option>Express</option>
+                <option>Standard</option>
+                <option>Premium</option>
+              </select>
+            </div>
+            <div>
+              <label>Mensagem</label>
+              <textarea id="mensagem" rows="3" placeholder="Conte-nos sobre o ponto, capital disponível e prazo desejado."></textarea>
+            </div>
+            <div class="row">
+              <label style="display:flex; align-items:center; gap:8px">
+                <input id="consent" type="checkbox" required>
+                <span>Autorizo contato e concordo com a Política de Privacidade (LGPD).</span>
+              </label>
+            </div>
+            <div class="cta-row">
+              <button class="btn btn-primary" type="submit">Enviar</button>
+              <a class="whatsapp" href="https://wa.me/5584987850394?text=Tenho%20interesse%20na%20franquia%20Easy%20Sa%C3%BAde" target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
+            </div>
+            <p class="disclaimer">Usamos a base legal de consentimento e/ou legítimo interesse para contato, com opt‑out a qualquer momento.</p>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Contato</h3>
+          <p><b>Atendimento ao Franqueado</b><br>
+          WhatsApp: <a href="https://wa.me/5584987850394" target="_blank" rel="noopener">+55 (84) 98785‑0394</a><br>
+          E‑mail: <a href="mailto:redeeasysaude@gmail.com">redeeasysaude@gmail.com</a></p>
+          <h3>Marca Easy Saúde</h3>
+          <p>Operação nacional por meio de franqueados credenciados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between;">
+      <div>
+        © 2025 Rede Easy Saúde — Franchising. Todos os direitos reservados.
+      </div>
+      <div>
+        <a href="#politica">Política de Privacidade</a> · <a href="#termos">Termos</a> · <a href="#cof">COF</a>
+      </div>
+    </div>
+    <div style="margin-top:12px" class="disclaimer">
+      Avisos: Os números apresentados (unidades, atendimentos, satisfação, payback) representam médias históricas e/ou projeções e não constituem promessa de resultado.
+      A operação assistencial segue normas sanitárias, CFM e LGPD. Telemedicina conforme resoluções aplicáveis. A COF será disponibilizada conforme a Lei nº 13.966/2019.
+    </div>
+  </div>
+</footer>
+
+<script>
+function formatNumber(n){
+  return n.toLocaleString('pt-BR',{maximumFractionDigits:0});
+}
+function calcPayback(){
+  const capex = Number(document.getElementById('capex').value || 0);
+  const revenue = Number(document.getElementById('revenue').value || 0);
+  const margin = Number(document.getElementById('margin').value || 0);
+  if(capex<=0 || revenue<=0 || margin<=0){
+    document.getElementById('resultado').value = 'Preencha todos os campos';
+    return;
+  }
+  const ebitda = revenue * (margin/100);
+  if(ebitda<=0){
+    document.getElementById('resultado').value = 'Margem inválida';
+    return;
+  }
+  const months = Math.ceil(capex / ebitda);
+  document.getElementById('resultado').value = months + ' meses (EBITDA ~ R$ ' + formatNumber(Math.round(ebitda)) + '/mês)';
+}
+function resetCalc(){
+  ['capex','revenue','margin','resultado'].forEach(id=>document.getElementById(id).value='');
+}
+function sendLead(e){
+  e.preventDefault();
+  const nome = document.getElementById('nome').value.trim();
+  const cidade = document.getElementById('cidade').value.trim();
+  const whats = document.getElementById('whats').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const modelo = document.getElementById('modelo').value;
+  const mensagem = document.getElementById('mensagem').value.trim();
+  const consent = document.getElementById('consent').checked;
+  if(!consent){ alert('É necessário concordar com a Política de Privacidade.'); return false; }
+  const payload = encodeURIComponent(
+    `Novo lead de franquia:\nNome: ${nome}\nCidade: ${cidade}\nWhatsApp: ${whats}\nEmail: ${email}\nModelo: ${modelo}\nMensagem: ${mensagem}`
+  );
+  // Redireciona para WhatsApp com o lead preenchido
+  window.location.href = `https://wa.me/5584987850394?text=${payload}`;
+  return false;
+}
+</script>
+</body>
+</html>
