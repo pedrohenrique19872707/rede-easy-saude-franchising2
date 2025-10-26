@@ -1,0 +1,1 @@
+# rede-easy-saude-franchising2
